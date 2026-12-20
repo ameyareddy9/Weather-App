@@ -1,0 +1,98 @@
+/*!***************************!*\
+  !*** css ./src/style.css ***!
+  \***************************/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(160deg, #e8f1fb, #f7f9fc);
+  color: #1f2a37;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 1.5rem;
+  font-weight: 600;
+}
+
+#search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#search-form input {
+  flex: 1;
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem;
+  border: 1px solid #c5d0de;
+  border-radius: 8px;
+}
+
+#search-form input:focus {
+  outline: 2px solid #4a90e2;
+  border-color: transparent;
+}
+
+#search-form button {
+  padding: 0.7rem 1.1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+#search-form button:hover {
+  background: #3a78c2;
+}
+
+.status {
+  text-align: center;
+  margin: 1rem 0 0;
+  color: #b42318;
+}
+
+.card {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.muted {
+  margin: 0.25rem 0 0;
+  color: #6b7a8c;
+  font-size: 0.9rem;
+}
+
+.temp {
+  margin: 1rem 0;
+  font-size: 3rem;
+  font-weight: 300;
+}
+
+[hidden] {
+  display: none !important;
+}
